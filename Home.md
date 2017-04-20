@@ -8,7 +8,7 @@
 1. **Project** = Temporary endeavor undertaken to create a unique product or service (Source: [PMI](http://pmi.org))
 1. **Part Numbers** = Component/s of a system that has been selected by the SI to complete the functionality of system.
 1. **Datasheet / Cut-sheet** = A document that summarizes the performance and other technical characteristics of a product, machine, component (e.g., an electronic component), material, a subsystem (e.g., a power supply) or software in sufficient detail to be used by a design engineer to integrate the component into a system.(Source [Wikipedia](https://en.wikipedia.org/wiki/Datasheet))
-1. **Third Party** = Testing organisation that test the component for certain world wide acknowledged performance standard. Like UL , FM , EN , BS , VDS etc.
+1. **Third Party** = Testing organisation that test the component for certain world wide acknowledged performance standard. Like [UL](http://www.ul.com) , [FM](http://www.fmglobal.com) , EN , BS , [VDS](http://vds-global.com/en/) etc.
 1. **Technical Bid** = Combination of documents that demonstrates and substantiates the suitability of proposed system to achieve what is being asked by the project & AHJ requirements. 
 1. **Stakeholders** = An individual, group, or organization, who may affect, be affected by, or perceive itself to be affected by a decision, activity, or outcome of a project' (Source: [PMI](http://pmi.org))
 1. **Submittal** = See Technical Bid.
@@ -32,13 +32,13 @@ On the basis of above basic and most important factors the supplier , contractor
 
 From a quality and best practice stand point the supplier is supposed to present a document to stakeholders
 
-
-##Why ? 
+## Why ? 
 Each project has its own challenge and documentary requirement, due to repeatedly changing nature of the compiled (submittal) document the need of the hour was to automate a repetitive task which was governed by certain factors.
 
-##How
+## How !
 
 Built a database [(SQLite)](http://sqlite.org/) that stores the relation of datasheet --> third party --> AHJ approval. A shell script [(PowerShell)](http://technet.microsoft.com/en-us/scriptcenter/dd742419.aspx) as a [UI](https://en.wikipedia.org/wiki/User_interface) that collects the input and as output compiles pdf datasheets with SQL query from SQLite and passes on the relation to [Pdftk](http://www.pdflabs.com/tools/pdftk-the-pdf-toolkit/) with a single file output.
 
-
-
+### Limitation
+1. Can Compile maximum of 350 part numbers. (PDFtk crashes after that)
+1. AHJ --> part number --> Third party is one to one
