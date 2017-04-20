@@ -4,12 +4,13 @@
 
 * System = A combination of electrical or mechanical components incorporated with feedback to achieve a certain automated functionality.
 * SI = System integrator , Contractor , Supplier
-* AHJ = Authority having Jurisdiction Like Electricity , Water , Municipality and Fire Department
+* AHJ = Authority having Jurisdiction Like Electricity , Water , Municipality and Fire Department.
 * Project = Temporary endeavor undertaken to create a unique product or service (Source http://pmi.org)
-* Part Numbers = Component of system that has been selected by the SI to complete the functionality of system.
+* Part Numbers = Component/s of a system that has been selected by the SI to complete the functionality of system.
+* Datasheet / Cut-sheet = A document that summarizes the performance and other technical characteristics of a product, machine, component (e.g., an electronic component), material, a subsystem (e.g., a power supply) or software in sufficient detail to be used by a design engineer to integrate the component into a system.(Source https://en.wikipedia.org/wiki/Datasheet)
 
 ## History
-* 2012 A Powershell scrpt that would read  This tool came into existence to automate repeated compilation of cut sheets (datasheet).
+* 2012 A Powershell script that would read part numbers from a text file and compile their datasheets This tool came into existence to automate repeated compilation of cut sheets (datasheet).
 
 ## Scope
 
