@@ -41,4 +41,4 @@ Built a database [(SQLite)](http://sqlite.org/) that stores the relation of data
 
 ### Limitation
 1. Can Compile maximum of 350 part numbers. (PDFtk crashes after that)
-1. AHJ --> part number --> Third party is one to one
+1. AHJ --> part number --> Third party is one to one relation.
