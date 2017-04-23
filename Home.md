@@ -8,7 +8,7 @@
 1. **Project** = Temporary endeavor undertaken to create a unique product or service (Source: [PMI](http://pmi.org))
 1. **Part Numbers** = Component/s of a system that has been selected by the SI to complete the functionality of system.
 1. **Datasheet / Cut-sheet** = A document that summarizes the performance and other technical characteristics of a product, machine, component (e.g., an electronic component), material, a subsystem (e.g., a power supply) or software in sufficient detail to be used by a design engineer to integrate the component into a system.(Source [Wikipedia](https://en.wikipedia.org/wiki/Datasheet))
-1. **Third Party** = Testing organisation that test the component for certain world wide acknowledged performance standard. Like [UL](http://www.ul.com) , [FM](http://www.fmglobal.com) , EN , BS , [VDS](http://vds-global.com/en/) etc.
+1. **Third Party** = Testing or Listing organisation that test the component for certain world wide acknowledged performance standard. Like [UL](http://www.ul.com) , [FM](http://www.fmglobal.com) , EN , BS , [VDS](http://vds-global.com/en/) etc.
 1. **Technical Bid** = Combination of documents that demonstrates and substantiates the suitability of proposed system to achieve what is being asked by the project & AHJ requirements. 
 1. **Stakeholders** = An individual, group, or organization, who may affect, be affected by, or perceive itself to be affected by a decision, activity, or outcome of a project' (Source: [PMI](http://pmi.org))
 1. **Submittal** = See Technical Bid.
