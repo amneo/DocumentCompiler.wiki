@@ -4,7 +4,7 @@
 
 1. **System** = A combination of electrical or mechanical components incorporated with feedback to achieve a certain automated functionality.
 1. **SI** = System integrator , Contractor , Supplier
-1. **AHJ** = Authority having Jurisdiction Like Electricity , Water , Municipality, Fire , Environmental , Defense , Customs   Department.
+1. **AHJ** = Authority having Jurisdiction Like Electricity , Water , Municipality, Fire (Civil Defense), Environmental , Defense , Customs   Department.
 1. **Project** = Temporary endeavor undertaken to create a unique product or service (Source: [PMI](http://pmi.org))
 1. **Part Numbers** = Component/s of a system that has been selected by the SI to complete the functionality of system.
 1. **Datasheet / Cut-sheet** = A document that summarizes the performance and other technical characteristics of a product, machine, component (e.g., an electronic component), material, a subsystem (e.g., a power supply) or software in sufficient detail to be used by a design engineer to integrate the component into a system.(Source [Wikipedia](https://en.wikipedia.org/wiki/Datasheet))
