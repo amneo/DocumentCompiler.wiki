@@ -33,7 +33,7 @@ On the basis of above basic and most important factors the supplier , contractor
 From a quality and best practice stand point the supplier is supposed to present a document to stakeholders
 
 ## Why ? 
-Each project has its own challenge and documentary requirement, due to repeatedly changing nature of the compiled (submittal) document. The tool is to automate this repetitive task, of document compilation.
+Each project has its own challenge and documentation requirement, due to repeatedly changing nature of the compiled (submittal) document. The tool is to automate this repetitive task, of document compilation.
 
 ## How !
 
