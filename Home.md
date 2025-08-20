@@ -14,6 +14,7 @@
 1. **Submittal** = See Technical Bid.
 
 ## History
+* **2015 :** LaTeX capability with metadata compliance updated. 👍 
 * **2012 :** A Powershell script that would read part numbers from a text file and compile their datasheets in given order. 👍 
 * **2013 :** SQLite was introduced in client server module over [smb](https://en.wikipedia.org/wiki/Server_Message_Block)  path to automate the mapping of the part numbers to third part and AHJ documents.
 * **2013-Q2 :** Stable version released and the script was tested to produce Technical bid of 350 part numbers under 40 seconds. 🥇 
@@ -38,6 +39,7 @@ Each project has its own challenge and documentation requirement, due to repeate
 ## How !
 
 Built a database [(SQLite)](http://sqlite.org/) that stores the relation of datasheet --> third party --> AHJ approval. A shell script [(PowerShell)](http://technet.microsoft.com/en-us/scriptcenter/dd742419.aspx) as a [UI](https://en.wikipedia.org/wiki/User_interface) that collects the input and as output compiles pdf datasheets with SQL query from SQLite and passes on the relation to [Pdftk](http://www.pdflabs.com/tools/pdftk-the-pdf-toolkit/) with a single file output.
+The Final technical document comes with LaTeX preamble defining formatting and metadata of the single file.
 
 ### Limitation
 1. Can Compile maximum of 350 part numbers. (PDFtk crashes after that)
